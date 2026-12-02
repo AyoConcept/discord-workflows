@@ -39,3 +39,5 @@ Automation idea for creators: an AI assistant that turns raw voice notes into po
 Google just shipped Orchestrator in Antigravity. One session, two models. Gemini 4 Carbon plans and reviews, Gemini 4 Hydrogen writes the code and runs the tests, and it hands control back when things break. Google says 24 percent less quota and 19 percent faster, with success near Carbon alone. The catch is the price of admission. Carbon Orchestrator is Ultra only.
 ---POST---
 Google robots just leveled up. Gemini Robotics 2.5 ran 200 plus tasks and hit 96 percent success on a Mercedes kitting job with Apptronik Apollo 2, on real production lines in Hungary and Germany. Real factory work, not a demo reel. The catch is it is still a proof of concept, not a production line yet.
+---POST---
+Claude just rewrote the API that runs every Claude request. Anthropic moved its Messages API from Python to Rust, and Claude wrote the first version in about a week. The payoff: about 70 percent less CPU per request, 80 percent less memory, 20 percent faster first token. Writing it took a week. Proving it matched the old one took months.
